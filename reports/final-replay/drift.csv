@@ -1,0 +1,45 @@
+country,standardized_mean_shift,alert
+Australia,0.22209529304029987,False
+Austria,0.26685842426667916,False
+Bahrain,0.1405108992397028,False
+Belgium,0.12213062771298779,False
+Bermuda,0.0,False
+Brazil,0.0,False
+Canada,0.15741570964318766,False
+Channel Islands,0.1307158222617385,False
+Cyprus,0.32810375937755304,False
+Czech Republic,231333333.3333333,True
+Denmark,0.09677152600470677,False
+EIRE,0.005546414894572183,False
+European Community,0.16551185596032308,False
+Finland,0.6177004264316368,False
+France,1.130475248474382,False
+Germany,0.869123857737822,False
+Greece,0.2521907663905362,False
+Hong Kong,0.7901247183820314,False
+Iceland,0.09977210046680253,False
+Israel,0.10599978800063602,False
+Italy,3.2281802125186583,True
+Japan,0.3388580638807836,False
+Korea,0.0,False
+Lebanon,0.0,False
+Lithuania,0.0,False
+Malta,0.30291760006135865,False
+Netherlands,0.126991269950162,False
+Nigeria,0.0,False
+Norway,0.07594128555123594,False
+Poland,0.2067782337813185,False
+Portugal,0.09102513911564004,False
+RSA,0.0,False
+Saudi Arabia,0.0,False
+Singapore,0.105999788000636,False
+Spain,0.1973064398508878,False
+Sweden,0.18371711321282028,False
+Switzerland,0.1319742652888427,False
+Thailand,0.0,False
+USA,2340333333.3333335,True
+United Arab Emirates,0.0,False
+United Kingdom,1.0085135455172642,False
+Unspecified,0.10518259793289209,False
+West Indies,0.0,False
+all,1.0121514708370414,False

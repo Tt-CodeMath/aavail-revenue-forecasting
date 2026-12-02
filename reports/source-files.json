@@ -1,0 +1,418 @@
+[
+  {
+    "split": "cs-train",
+    "file": "invoices-2017-11.json",
+    "rows": 9502,
+    "columns": [
+      "country",
+      "customer_id",
+      "invoice",
+      "price",
+      "stream_id",
+      "times_viewed",
+      "year",
+      "month",
+      "day"
+    ]
+  },
+  {
+    "split": "cs-train",
+    "file": "invoices-2017-12.json",
+    "rows": 35726,
+    "columns": [
+      "country",
+      "customer_id",
+      "invoice",
+      "total_price",
+      "stream_id",
+      "times_viewed",
+      "year",
+      "month",
+      "day"
+    ]
+  },
+  {
+    "split": "cs-train",
+    "file": "invoices-2018-01.json",
+    "rows": 35682,
+    "columns": [
+      "country",
+      "customer_id",
+      "invoice",
+      "total_price",
+      "StreamID",
+      "TimesViewed",
+      "year",
+      "month",
+      "day"
+    ]
+  },
+  {
+    "split": "cs-train",
+    "file": "invoices-2018-02.json",
+    "rows": 29873,
+    "columns": [
+      "country",
+      "customer_id",
+      "invoice",
+      "price",
+      "StreamID",
+      "TimesViewed",
+      "year",
+      "month",
+      "day"
+    ]
+  },
+  {
+    "split": "cs-train",
+    "file": "invoices-2018-03.json",
+    "rows": 38618,
+    "columns": [
+      "country",
+      "customer_id",
+      "invoice",
+      "price",
+      "StreamID",
+      "TimesViewed",
+      "year",
+      "month",
+      "day"
+    ]
+  },
+  {
+    "split": "cs-train",
+    "file": "invoices-2018-04.json",
+    "rows": 33183,
+    "columns": [
+      "country",
+      "customer_id",
+      "invoice",
+      "price",
+      "StreamID",
+      "TimesViewed",
+      "year",
+      "month",
+      "day"
+    ]
+  },
+  {
+    "split": "cs-train",
+    "file": "invoices-2018-05.json",
+    "rows": 38391,
+    "columns": [
+      "country",
+      "customer_id",
+      "invoice",
+      "price",
+      "StreamID",
+      "TimesViewed",
+      "year",
+      "month",
+      "day"
+    ]
+  },
+  {
+    "split": "cs-train",
+    "file": "invoices-2018-06.json",
+    "rows": 38987,
+    "columns": [
+      "country",
+      "customer_id",
+      "invoice",
+      "price",
+      "StreamID",
+      "TimesViewed",
+      "year",
+      "month",
+      "day"
+    ]
+  },
+  {
+    "split": "cs-train",
+    "file": "invoices-2018-07.json",
+    "rows": 34097,
+    "columns": [
+      "country",
+      "customer_id",
+      "invoice",
+      "price",
+      "StreamID",
+      "TimesViewed",
+      "year",
+      "month",
+      "day"
+    ]
+  },
+  {
+    "split": "cs-train",
+    "file": "invoices-2018-08.json",
+    "rows": 33448,
+    "columns": [
+      "country",
+      "customer_id",
+      "invoice",
+      "price",
+      "StreamID",
+      "TimesViewed",
+      "year",
+      "month",
+      "day"
+    ]
+  },
+  {
+    "split": "cs-train",
+    "file": "invoices-2018-09.json",
+    "rows": 42379,
+    "columns": [
+      "country",
+      "customer_id",
+      "invoice",
+      "price",
+      "StreamID",
+      "TimesViewed",
+      "year",
+      "month",
+      "day"
+    ]
+  },
+  {
+    "split": "cs-train",
+    "file": "invoices-2018-10.json",
+    "rows": 61752,
+    "columns": [
+      "country",
+      "customer_id",
+      "invoice",
+      "price",
+      "StreamID",
+      "TimesViewed",
+      "year",
+      "month",
+      "day"
+    ]
+  },
+  {
+    "split": "cs-train",
+    "file": "invoices-2018-11.json",
+    "rows": 86138,
+    "columns": [
+      "country",
+      "customer_id",
+      "invoice",
+      "price",
+      "StreamID",
+      "TimesViewed",
+      "year",
+      "month",
+      "day"
+    ]
+  },
+  {
+    "split": "cs-train",
+    "file": "invoices-2018-12.json",
+    "rows": 50166,
+    "columns": [
+      "country",
+      "customer_id",
+      "invoice",
+      "total_price",
+      "StreamID",
+      "TimesViewed",
+      "year",
+      "month",
+      "day"
+    ]
+  },
+  {
+    "split": "cs-train",
+    "file": "invoices-2019-01.json",
+    "rows": 39121,
+    "columns": [
+      "country",
+      "customer_id",
+      "invoice",
+      "total_price",
+      "stream_id",
+      "times_viewed",
+      "year",
+      "month",
+      "day"
+    ]
+  },
+  {
+    "split": "cs-train",
+    "file": "invoices-2019-02.json",
+    "rows": 27418,
+    "columns": [
+      "country",
+      "customer_id",
+      "invoice",
+      "price",
+      "stream_id",
+      "times_viewed",
+      "year",
+      "month",
+      "day"
+    ]
+  },
+  {
+    "split": "cs-train",
+    "file": "invoices-2019-03.json",
+    "rows": 35055,
+    "columns": [
+      "country",
+      "customer_id",
+      "invoice",
+      "price",
+      "stream_id",
+      "times_viewed",
+      "year",
+      "month",
+      "day"
+    ]
+  },
+  {
+    "split": "cs-train",
+    "file": "invoices-2019-04.json",
+    "rows": 29825,
+    "columns": [
+      "country",
+      "customer_id",
+      "invoice",
+      "price",
+      "stream_id",
+      "times_viewed",
+      "year",
+      "month",
+      "day"
+    ]
+  },
+  {
+    "split": "cs-train",
+    "file": "invoices-2019-05.json",
+    "rows": 39031,
+    "columns": [
+      "country",
+      "customer_id",
+      "invoice",
+      "price",
+      "stream_id",
+      "times_viewed",
+      "year",
+      "month",
+      "day"
+    ]
+  },
+  {
+    "split": "cs-train",
+    "file": "invoices-2019-06.json",
+    "rows": 34601,
+    "columns": [
+      "country",
+      "customer_id",
+      "invoice",
+      "price",
+      "stream_id",
+      "times_viewed",
+      "year",
+      "month",
+      "day"
+    ]
+  },
+  {
+    "split": "cs-train",
+    "file": "invoices-2019-07.json",
+    "rows": 42018,
+    "columns": [
+      "country",
+      "customer_id",
+      "invoice",
+      "price",
+      "stream_id",
+      "times_viewed",
+      "year",
+      "month",
+      "day"
+    ]
+  },
+  {
+    "split": "cs-production",
+    "file": "invoices-2019-08.json",
+    "rows": 34936,
+    "columns": [
+      "country",
+      "customer_id",
+      "invoice",
+      "price",
+      "stream_id",
+      "times_viewed",
+      "year",
+      "month",
+      "day"
+    ]
+  },
+  {
+    "split": "cs-production",
+    "file": "invoices-2019-09.json",
+    "rows": 50170,
+    "columns": [
+      "country",
+      "customer_id",
+      "invoice",
+      "price",
+      "stream_id",
+      "times_viewed",
+      "year",
+      "month",
+      "day"
+    ]
+  },
+  {
+    "split": "cs-production",
+    "file": "invoices-2019-10.json",
+    "rows": 63854,
+    "columns": [
+      "country",
+      "customer_id",
+      "invoice",
+      "price",
+      "stream_id",
+      "times_viewed",
+      "year",
+      "month",
+      "day"
+    ]
+  },
+  {
+    "split": "cs-production",
+    "file": "invoices-2019-11.json",
+    "rows": 83655,
+    "columns": [
+      "country",
+      "customer_id",
+      "invoice",
+      "price",
+      "stream_id",
+      "times_viewed",
+      "year",
+      "month",
+      "day"
+    ]
+  },
+  {
+    "split": "cs-production",
+    "file": "invoices-2019-12.json",
+    "rows": 19744,
+    "columns": [
+      "country",
+      "customer_id",
+      "invoice",
+      "total_price",
+      "stream_id",
+      "times_viewed",
+      "year",
+      "month",
+      "day"
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "http_predictions": 5676,
+  "http_errors": 0,
+  "mature_labels": 4356,
+  "pending_labels": 1320,
+  "countries_including_all": 44,
+  "retrain_every_days": 7,
+  "training_events": 19,
+  "observed_through": "2019-12-06",
+  "p95_latency_ms": 23.64839999972901
+}

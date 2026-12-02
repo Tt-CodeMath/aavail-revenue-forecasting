@@ -1,0 +1,46 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.2, pytest-8.3.4, pluggy-1.7.0 -- /usr/local/bin/python
+cachedir: .pytest_cache
+rootdir: /app
+collecting ... collected 38 items
+
+tests/test_api.py::test_predict[all] PASSED                              [  2%]
+tests/test_api.py::test_predict[A] PASSED                                [  5%]
+tests/test_api.py::test_invalid_requests[None] PASSED                    [  7%]
+tests/test_api.py::test_invalid_requests[body1] PASSED                   [ 10%]
+tests/test_api.py::test_invalid_requests[body2] PASSED                   [ 13%]
+tests/test_api.py::test_invalid_requests[body3] PASSED                   [ 15%]
+tests/test_api.py::test_invalid_requests[body4] PASSED                   [ 18%]
+tests/test_api.py::test_invalid_requests[body5] PASSED                   [ 21%]
+tests/test_api.py::test_invalid_requests[body6] PASSED                   [ 23%]
+tests/test_api.py::test_invalid_requests[body7] PASSED                   [ 26%]
+tests/test_api.py::test_health_and_missing_model PASSED                  [ 28%]
+tests/test_api.py::test_train_and_logs PASSED                            [ 31%]
+tests/test_api.py::test_bad_training_request PASSED                      [ 34%]
+tests/test_api.py::test_method PASSED                                    [ 36%]
+tests/test_api.py::test_cache_refreshes_observations_and_models PASSED   [ 39%]
+tests/test_data.py::test_zip_aliases_and_values PASSED                   [ 42%]
+tests/test_data.py::test_bad_records_fail[updates0] PASSED               [ 44%]
+tests/test_data.py::test_bad_records_fail[updates1] PASSED               [ 47%]
+tests/test_data.py::test_bad_records_fail[updates2] PASSED               [ 50%]
+tests/test_data.py::test_bad_records_fail[updates3] PASSED               [ 52%]
+tests/test_data.py::test_missing_and_empty_sources PASSED                [ 55%]
+tests/test_data.py::test_all_includes_small_countries PASSED             [ 57%]
+tests/test_data.py::test_country_absent_from_delivery_has_zero_calendar PASSED [ 60%]
+tests/test_logging.py::test_append_roundtrip PASSED                      [ 63%]
+tests/test_logging.py::test_nonfinite_log_rejected PASSED                [ 65%]
+tests/test_model.py::test_target_and_feature_boundaries PASSED           [ 68%]
+tests/test_model.py::test_future_changes_cannot_change_features PASSED   [ 71%]
+tests/test_model.py::test_label_purge PASSED                             [ 73%]
+tests/test_model.py::test_training_roundtrip_and_predictions PASSED      [ 76%]
+tests/test_model.py::test_reject_unsafe_predictions[missing-2020-01-01] PASSED [ 78%]
+tests/test_model.py::test_reject_unsafe_predictions[all-2018-12-01] PASSED [ 81%]
+tests/test_model.py::test_reject_unsafe_predictions[all-2025-01-01] PASSED [ 84%]
+tests/test_model.py::test_past_prediction_ignores_future_history PASSED  [ 86%]
+tests/test_model.py::test_comparison_purges_every_fold PASSED            [ 89%]
+tests/test_model.py::test_calendar_gaps_rejected PASSED                  [ 92%]
+tests/test_monitoring.py::test_metrics_hand_calculated PASSED            [ 94%]
+tests/test_monitoring.py::test_only_mature_labels_are_scored PASSED      [ 97%]
+tests/test_monitoring.py::test_mean_shift_signal PASSED                  [100%]
+
+============================== 38 passed in 0.78s ==============================

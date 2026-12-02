@@ -1,0 +1,55 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 375B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12.2-slim
+#2 DONE 1.9s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 109B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 28.50kB done
+#4 DONE 0.1s
+
+#5 [1/8] FROM docker.io/library/python:3.12.2-slim@sha256:5dc6f84b5e97bfb0c90abfb7c55f3cacc2cb6687c8f920b64a833a2219875997
+#5 resolve docker.io/library/python:3.12.2-slim@sha256:5dc6f84b5e97bfb0c90abfb7c55f3cacc2cb6687c8f920b64a833a2219875997
+#5 resolve docker.io/library/python:3.12.2-slim@sha256:5dc6f84b5e97bfb0c90abfb7c55f3cacc2cb6687c8f920b64a833a2219875997 0.1s done
+#5 DONE 0.1s
+
+#6 [2/8] WORKDIR /app
+#6 CACHED
+
+#7 [3/8] COPY requirements.txt .
+#7 CACHED
+
+#8 [4/8] RUN pip install --no-cache-dir -r requirements.txt
+#8 CACHED
+
+#9 [5/8] COPY aavail aavail
+#9 DONE 0.2s
+
+#10 [6/8] COPY tests tests
+#10 DONE 0.2s
+
+#11 [7/8] COPY app.py run_tests.py pipeline.py simulate.py download_data.py ./
+#11 DONE 0.4s
+
+#12 [8/8] COPY runtime/model.joblib runtime/observed.csv runtime/selections.json ./runtime/
+#12 DONE 0.3s
+
+#13 exporting to image
+#13 exporting layers
+#13 exporting layers 1.1s done
+#13 exporting manifest sha256:415c445a20090a327c47441041262783ad7c3a432befe8b54249845657bcd314 0.1s done
+#13 exporting config sha256:d0c3dbad9dab276db7a1a4eec8668c67ece7a0335b6787bad988d9cbddc182a3 0.1s done
+#13 exporting attestation manifest sha256:bba6ae7e4ce8a058774ecb9c4aa171d2f6465100cdb051f1624a8ff8ea163ee6 0.1s done
+#13 exporting manifest list sha256:ef3377fdf561c8d2b0f7a0b10da19aee8923620fc90c682170467ca42543b116
+#13 exporting manifest list sha256:ef3377fdf561c8d2b0f7a0b10da19aee8923620fc90c682170467ca42543b116 0.1s done
+#13 naming to docker.io/library/aavail-api:capstone 0.0s done
+#13 unpacking to docker.io/library/aavail-api:capstone
+#13 unpacking to docker.io/library/aavail-api:capstone 0.4s done
+#13 DONE 1.9s

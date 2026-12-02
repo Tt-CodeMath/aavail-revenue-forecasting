@@ -1,0 +1,16 @@
+{
+  "runtime_files_before": {
+    "model.joblib": "b13d40ac159846880a551c9c686229dbbc90c3a3acc991c43b0850522361d0ba",
+    "observed.csv": "484f15fb97c4d10ba60c1ffdf2d609a0d280a687da1e0f063bd11626db799082",
+    "selections.json": "46da215040ddda64d923b68980a75277d5265995e4578be4bec7ee2be408a7ed",
+    "logs\\training.jsonl": "6f0874a9e4aa41c744fb7bafede876fadd5f2e156c58d46a696d6ac9bdd7655f"
+  },
+  "runtime_files_after": {
+    "model.joblib": "b13d40ac159846880a551c9c686229dbbc90c3a3acc991c43b0850522361d0ba",
+    "observed.csv": "484f15fb97c4d10ba60c1ffdf2d609a0d280a687da1e0f063bd11626db799082",
+    "selections.json": "46da215040ddda64d923b68980a75277d5265995e4578be4bec7ee2be408a7ed",
+    "logs\\training.jsonl": "6f0874a9e4aa41c744fb7bafede876fadd5f2e156c58d46a696d6ac9bdd7655f"
+  },
+  "unchanged": true,
+  "test_exit_code": 0
+}

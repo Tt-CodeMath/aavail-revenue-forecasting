@@ -1,0 +1,50 @@
+{
+  "image_id": "sha256:ef3377fdf561c8d2b0f7a0b10da19aee8923620fc90c682170467ca42543b116",
+  "health": {
+    "model_ready": true,
+    "status": "ok"
+  },
+  "predictions": [
+    {
+      "baseline_revenue": 182877.601,
+      "country": "all",
+      "date": "2019-08-01",
+      "end_date": "2019-08-30",
+      "horizon_days": 30,
+      "latency_ms": 91.04400100000021,
+      "model": "smooth",
+      "model_version": "f16108ea76e14d94be97ab6919eaaa8e",
+      "predicted_revenue": 183267.31305530434,
+      "recent_revenue": 37519.98,
+      "training_cutoff": "2019-07-31"
+    },
+    {
+      "baseline_revenue": 169826.811,
+      "country": "United Kingdom",
+      "date": "2019-08-01",
+      "end_date": "2019-08-30",
+      "horizon_days": 30,
+      "latency_ms": 5.837212000017189,
+      "model": "smooth",
+      "model_version": "f16108ea76e14d94be97ab6919eaaa8e",
+      "predicted_revenue": 170109.1112768917,
+      "recent_revenue": 34231.13000000001,
+      "training_cutoff": "2019-07-31"
+    },
+    {
+      "baseline_revenue": 2679.1,
+      "country": "Germany",
+      "date": "2019-08-01",
+      "end_date": "2019-08-30",
+      "horizon_days": 30,
+      "latency_ms": 7.499074000008932,
+      "model": "gradient_boosting",
+      "model_version": "f16108ea76e14d94be97ab6919eaaa8e",
+      "predicted_revenue": 2317.086552228544,
+      "recent_revenue": 535.6200000000005,
+      "training_cutoff": "2019-07-31"
+    }
+  ],
+  "training_cutoff": "2019-07-31",
+  "prediction_log_lines": 3
+}
